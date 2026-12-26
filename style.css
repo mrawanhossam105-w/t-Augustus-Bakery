@@ -1,0 +1,60 @@
+body {
+      background-color: #FAF5ED;
+      color: #3B2012;
+      font-family: 'DM Sans', sans-serif;
+      overflow-x: hidden;
+    }
+
+    /* Gold caramel button gradient */
+    .btn-gold {
+      background: linear-gradient(135deg, #C48A3A 0%, #9E6622 100%);
+      transition: all 0.25s ease;
+    }
+    .btn-gold:hover {
+      background: linear-gradient(135deg, #CE9646 0%, #8E591A 100%);
+      transform: translateY(-1px);
+      box-shadow: 0 8px 20px rgba(185, 123, 47, 0.3);
+    }
+
+    /* Organic curved mask for hero image on desktop */
+    @media (min-width: 1024px) {
+      .hero-image-curve {
+        clip-path: path('M 85 0 C 20 120, -15 260, 45 410 C 70 475, 45 560, 0 650 L 900 650 L 900 0 Z');
+      }
+    }
+
+    /* Soft scalloped badge effect */
+    .seal-badge {
+      background: radial-gradient(circle, #FDFBF7 65%, #F4ECE1 100%);
+      box-shadow: 0 12px 32px rgba(59, 32, 18, 0.18), inset 0 0 0 1px rgba(185, 123, 47, 0.35);
+    }
+
+    /* Subtle wheat decorative background line art */
+    .wheat-bg {
+      opacity: 0.14;
+      pointer-events: none;
+    }
+
+    /* Product card hover */
+    .product-card {
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .product-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 18px 38px rgba(59, 32, 18, 0.1);
+    }
+    .product-card:hover img {
+      transform: scale(1.04);
+    }
+    .product-card img {
+      transition: transform 0.5s ease;
+    }
+
+    /* Toast animation */
+    @keyframes slideUpFade {
+      from { opacity: 0; transform: translate(-50%, 16px); }
+      to { opacity: 1; transform: translate(-50%, 0); }
+    }
+    .toast-anim {
+      animation: slideUpFade 0.3s ease forwards;
+    }
